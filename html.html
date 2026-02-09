@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hi Love Kumusta ka?</title>
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  background:#ffe6ec;
+  text-align:center;
+  margin:0;
+  padding:40px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  max-width:400px;
+  margin:auto;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+  color:#e63946;
+}
+
+button{
+  background:#ff6b81;
+  border:none;
+  color:white;
+  padding:10px 15px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>💖 Happy Valentine's Day 💖</h1>
+  <p id="message">Click the button to show a sweet message!</p>
+  <button onclick="showMessage()">Show Message</button>
+</div>
+
+<script>
+function showMessage(){
+  document.getElementById("message").innerText =
+  "I hope masaya kapa sa pag sasama natin at hindi ka pa nag sasawa isa lang masasabi ko mahal na mahal kita";
+}
+</script>
+
+</body>
+</html>
